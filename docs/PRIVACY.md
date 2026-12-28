@@ -1,6 +1,6 @@
 # Privacy — what leaves your PC
 
-TeaTools handles your microphone and your words, so here's the honest account of what stays on your machine and what gets sent out. Short version: **on the free default path, only your translated text leaves your PC, and only to your translation provider.**
+TeaTools handles your microphone and your words, so here's the honest account of what stays on your machine and what gets sent out. Short version: **on the free default path, only the text to be translated leaves your PC, and only to Microsoft, or to Google as the backup.**
 
 ## Translation — your text goes to your translation provider
 
@@ -8,8 +8,8 @@ To translate, TeaTalk has to send your recognized text to a translation service.
 
 | Engine | What is sent, and to whom |
 |---|---|
-| **Microsoft Edge — the free default** | Your text is sent to Microsoft's Edge translation service. Keyless, no account. |
-| **Google Translate (free)** | Your text is sent to Google Translate. This is also the **automatic fallback**: if the Edge service fails, TeaTalk retries the same line through Google so your words still reach the chatbox. |
+| **Microsoft Edge — the free default** | Your text is sent to Microsoft's Edge translation service. Keyless, no account. This is also the **automatic fallback for Google**: if you picked Google Translate and it fails or takes too long, TeaTalk sends the same line to Microsoft, and keeps using Edge for about 30 seconds before trying Google again. The switch is automatic: it happens in the background without a message, and there isn't a setting for it. |
+| **Google Translate (free)** | Your text is sent to Google Translate. This is also the **automatic fallback for Edge**, and for OpenRouter unless you turn that off: if the service you picked fails or takes too long, TeaTalk sends the same line to Google, and keeps using Google for about 30 seconds before trying your service again. |
 | **OpenRouter (bring your own key)** | Your text is sent to OpenRouter (and on to the model you chose). Only used if you opt in by entering your own OpenRouter API key. |
 
 Before your text is sent to *any* translation service, TeaTalk **masks out URLs and @mentions** and restores them afterward — so links and handles you say aren't shipped to the translator.
