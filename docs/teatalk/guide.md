@@ -37,7 +37,11 @@ For local Whisper you can pick a model size — **Tiny** (~78 MB, fastest, least
 | **Google Translate** | Free | No | No |
 | **OpenRouter LLM** | Paid (your OpenRouter usage) | Yes — OpenRouter key | Yes |
 
-The two free engines cover the vast majority of language pairs at zero cost. **Edge Translate** (Microsoft's translator) is the default — keyless and zero-setup; if it ever hiccups, TeaTalk automatically falls back to Google for that line so your message still gets through. **OpenRouter** routes translation through a large language model of your choice for higher-quality, context-aware translation — it's the "bring your own key" upgrade.
+The two free engines cover the vast majority of language pairs at zero cost. **Edge Translate** (Microsoft's translator) is the default — keyless and zero-setup; if it fails, TeaTalk tries Google for that line, as long as Google supports your languages. It works the other way too: if you picked Google and it fails, TeaTalk tries Edge, so your text goes to Microsoft. The switch happens quietly, so your conversation can carry on. After a failure, TeaTalk uses the backup for about 30 seconds before trying your chosen engine again. If neither can translate a line, TeaTalk tells you it wasn't sent, and the next one tries your chosen engine again.
+
+A few languages work with only one of the two, so they have no backup. Google only: Belarusian, Breton, Cebuano, Hawaiian, Javanese, Latin, Luxembourgish, Occitan, Sanskrit, Sundanese, Tajik and Yiddish. Edge only: Faroese and Tibetan.
+
+**OpenRouter** routes translation through a large language model of your choice for higher-quality, context-aware translation — it's the "bring your own key" upgrade.
 
 #### Using OpenRouter
 
@@ -47,7 +51,7 @@ Choose **OpenRouter LLM** as the translation engine in Settings and a small conf
 - **Model** — defaults to `openai/gpt-4o-mini`. The model box suggests options fetched from OpenRouter (voice-capable models are marked "Recommended"), but you can type any model id. Leave it blank to fall back to the default.
 - **Temperature** — defaults to `0.3`. Lower is more literal; higher is more creative.
 - **Base URL** — defaults to OpenRouter's endpoint. Leave it blank unless you're pointing at a compatible proxy.
-- **Fall back to free translation if my model fails** — on by default. If OpenRouter errors out, TeaTalk retries once through free Google Translate so your line still reaches the chatbox, and warns you it did. Turn this off if you'd rather the line be dropped than sent through the free engine.
+- **Fall back to free translation if my model fails** — on by default. If OpenRouter fails, TeaTalk tries free Google Translate for that line and shows a message if that works. Turn this off if you'd rather the line be dropped than sent through the free engine.
 
 ## Chatbox format
 

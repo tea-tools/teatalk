@@ -24,12 +24,12 @@ The local speech-recognition path needs no account or API key. Enable TeaTalk, s
 ## Why you'll like it
 
 - 🗣️ **Speak, don't type.** Your voice becomes chatbox text in another language while you keep talking — live, no menus, no stopping mid-sentence.
-- 🆓 **Free out of the box.** Speech recognition runs on your PC (local Whisper); translation is built in (Microsoft Edge, with automatic fallback to Google). No account, no API key.
+- 🆓 **Free out of the box.** Speech recognition runs on your PC (local Whisper); translation is built in (Microsoft Edge or Google, and each can back the other up). No account, no API key.
 - 🔇 **Mute players are first-class here.** Switch on **Ignore mute** and TeaTalk turns your speech into chatbox text even while your VRChat mic is muted — so you're always in the conversation.
 - 🧠 **Translation that follows the conversation.** Bring your own OpenRouter key and TeaTalk carries context between lines — pronouns, follow-ups, and names stay consistent instead of each sentence being translated cold. (The free path needs no key.)
 - 🎨 **Actually designed.** A soft "Pastel Glass" interface, light and dark themes, and one consistent style across every module — an OSC tool that feels like it belongs in VRChat.
 - 🔀 **Translate or transcribe.** Post your words in another language, or caption your own speech as-is. One click to switch.
-- 💬 **Live captions (opt-in preview).** Watch your words appear in the chatbox as you speak, before the finished translation lands. Off by default — turn it on in **Chatbox** settings. It's a preview, so expect rough edges.
+- 💬 **Live captions.** Watch your words appear in the chatbox as you speak, before the finished translation lands. On by default — you can turn it off in **Chatbox** settings. Early text is a best guess and can change.
 - 🌐 **Auto-detects your language.** Just talk — TeaTalk figures out what you're speaking. Prefer to pin one language? Pick it, and local recognition gets faster.
 - 📝 **Reads the way you want.** Show the original first, the translation first, or translation only.
 
@@ -37,7 +37,7 @@ The local speech-recognition path needs no account or API key. Enable TeaTalk, s
 
 ## Download
 
-**[Download TeaTools v0.1.0-beta.4 for Windows x64](https://github.com/tea-tools/teatalk/releases/download/v0.1.0-beta.4/TeaTools-win-Setup.exe)** — digitally signed installer. [Release notes](https://github.com/tea-tools/teatalk/releases/tag/v0.1.0-beta.4).
+**[Download TeaTools v0.1.0-beta.5 for Windows x64](https://github.com/tea-tools/teatalk/releases/download/v0.1.0-beta.5/TeaTools-win-Setup.exe)** — digitally signed installer. [Release notes](https://github.com/tea-tools/teatalk/releases/tag/v0.1.0-beta.5).
 
 1. Download **TeaTools-win-Setup.exe**.
 2. Close an older running copy, then run the installer.
@@ -56,7 +56,7 @@ The installed app checks for new releases and asks before downloading and instal
 The **default path is free and runs on your machine:**
 
 - **Speech → text** happens **on your PC** with local Whisper. Your voice audio isn't sent to a server on this path.
-- **Translation** uses free, keyless engines (Microsoft Edge, falling back to Google automatically if the Edge endpoint hiccups) — fallback can also fail.
+- **Translation** uses free, keyless engines: Microsoft Edge by default, or Google if you pick it. If one has trouble, TeaTalk tries the other where your languages allow. If neither can translate a line, TeaTalk tells you it wasn't sent.
 
 That's the whole free path. No account, no key, no catch.
 
@@ -77,8 +77,6 @@ API keys are sent to their selected provider when making authenticated requests.
 
 ## Docs
 
-The same docs that ship inside the download, readable here first.
-
 | If you want to… | Read |
 |---|---|
 | Install it, connect it to VRChat, get your first line into the chatbox | [Getting started](docs/getting-started.md) |
@@ -96,7 +94,7 @@ Something unclear or plain wrong? Say so on [Discord](https://discord.gg/GUdBNfX
 ## Privacy, honestly
 
 - On the **default path, your voice is turned into text on your own PC** and isn't shipped to a server. (If you opt into a cloud speech engine, audio does leave your PC — that's your choice.)
-- **Translation** text goes to whichever engine you've picked (Edge/Google on the free path, or OpenRouter if you bring a key).
+- **Translation** text goes to the engine you've picked, and to its backup if that engine fails or is slow. Microsoft Edge and Google back each other up. If you bring an OpenRouter key, Google is the backup unless you turn that off.
 - **Respect-VRChat-mute is on by default:** TeaTalk follows its configured mute policy; see the [mute guide](docs/teatalk/staying-muted.md) for capture and output behavior.
 - **Diagnostics are available in this beta:** automatic crash uploads follow your consent setting; sending a problem report is an explicit action. Reports may contain diagnostic logs, settings and file paths. See the [privacy guide](docs/PRIVACY.md).
 

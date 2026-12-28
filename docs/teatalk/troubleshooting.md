@@ -22,10 +22,16 @@ Work down this list:
 - **Names/terms getting mangled?** Add them to the [glossary](guide.md#glossary).
 - **Translations drift across sentences?** Raise **Conversation memory** (OpenRouter only).
 
+## TeaTalk says the translator is having trouble
+
+- **Try again in a moment.** The free translators sometimes have short problems, and TeaTalk tries again with your next line.
+- **If it keeps happening, check your internet connection.** TeaTalk shows the same message when it can't get online.
+- **If it says there's no backup for your language,** only one of the free translators supports it. See [engines](guide.md#engines). **OpenRouter** is another option if you have your own key.
+
 ## OpenRouter says it failed
 
 - **Check your key and model.** A bad key or an unavailable model id causes failures. The model box's suggestions are safe choices; blank uses the default (`openai/gpt-4o-mini`).
-- **You'll usually still get your line:** with "fall back to free translation" on (the default), TeaTalk retries once through Google and tells you it did. If you turned that off, the line is dropped instead.
+- **You'll usually still get your line:** with "fall back to free translation" on (the default), TeaTalk tries Google Translate for that line and shows a message if that works. For about 30 seconds afterwards, lines go straight to Google without another message. If you turned that off, the line is dropped instead.
 
 ## My typed lines work but my voice doesn't
 

@@ -17,7 +17,7 @@ For guidance on *when* to use these, see the [user guide](guide.md).
 
 | Setting | Default | Effect |
 |---|---|---|
-| Translation engine | Edge Translate | Edge Translate (Microsoft, free), Google Translate (free), or OpenRouter LLM (needs key). If Edge fails, TeaTalk auto-falls back to Google. |
+| Translation engine | Edge Translate | Edge Translate (Microsoft, free), Google Translate (free), or OpenRouter LLM (needs key). If Edge fails, TeaTalk auto-falls back to Google; if Google fails, it falls back to Edge. |
 | OpenRouter API key | *(empty)* | Your OpenRouter key. Masked; normally stored encrypted (Windows DPAPI) — see [Notes on storage](#notes-on-storage) for when it isn't. Only used by the OpenRouter engine. |
 | OpenRouter model | `openai/gpt-4o-mini` | The model OpenRouter uses. Free-text; suggestions are offered. Blank falls back to the default. |
 | OpenRouter temperature | `0.3` | 0–2. Lower = more literal, higher = more creative. |
