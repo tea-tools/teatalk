@@ -1,6 +1,6 @@
 # TeaTalk
 
-*Say it once. They read it in their language.*
+*Say it in your language. They read it in theirs.*
 
 **Real-time speech translation for VRChat.** You talk normally; the people around you read it in their language, right in the in-game chatbox — while you keep talking.
 
